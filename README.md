@@ -19,9 +19,6 @@
 
 <br/>
 
-## Join my Discord Server [@LegendWorks](https://discord.gg/8vtkfhBVSg)
-
-
 <div align="center">
 
 <img src="https://img.shields.io/badge/AI_Developer-1E90FF?style=flat-rounded&logo=openai&logoColor=white"/>
